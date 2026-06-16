@@ -1,0 +1,48 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+**/node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+dist/
+build/
+out/
+.cache/
+.vite/
+coverage/
+coverage-final.json
+
+# Environment files
+.env
+.env.*
+
+# IDE and editor settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+/server/node_modules
+# OS temporary files
+*.tmp
+*.temp
+*.swp
+*.lock
+
+# Misc
+*.local
